@@ -10,8 +10,9 @@ FICHA ────────────────────────�
 Aluna ....... Alexsandra Moura
 Curso ....... Todas em Tech Futuro+: IA Aplicada
 Instituição . Reprograma
-Projetos .... 13 entregas (9 individuais, 4 em grupo)
-Status ...... Em andamento
+Projetos .... 16 entregas (12 individuais, 4 em grupo)
+Final ....... ElasMapeiam (S14 a S16)
+Status ...... Concluído
 ```
 
 ## Projetos
@@ -27,10 +28,13 @@ Status ...... Em andamento
 | [S7](./S7-matriz-esforco-impacto/) | **Matriz de Esforço × Impacto** | Priorização de tarefas para IA; o agente autônomo virou automação + LLM | Individual |
 | [S8](./S8-analise-avancada-ocupacao-renda/) | **Nossa Análise Avançada** · Ocupação × Renda | Limpeza de dataset (103 duplicatas), cruzamento de duas variáveis e recomendação para duas personas | Grupo |
 | [S9](./S9-detetive-de-vies/) | **Detetive de Viés** · O bairro decide o crédito? | Auditoria de IA de crédito: teste 10 × 10, plano de risco e veredito "não lança" | Grupo |
-| [S10](./S10-modelagem-de-negocio-precificacao/) | **Modelagem de Negócio + Precificação** · LALAser | Problema medido em reais, piso de preço, hipótese de A para B, teste de 30 dias e pitch de 90 segundos | Individual |
+| [S10](./S10-modelagem-de-negocio-precificacao/) | **Modelagem de Negócio + Precificação** · Lalalaser | Problema medido em reais, piso de preço, hipótese de A para B, teste de 30 dias e pitch de 90 segundos | Individual |
 | [S11](./S11-consultoria-de-ia-prisma/) | **Consultoria de IA** · Prisma IA para a VivaBem | Assistente de IA para o atendente (RAG + MCP + guardrails), benchmarking de 4 caminhos e piloto de 90 dias | Grupo |
 | [S12](./S12-vibe-coding-arquivos-de-ux/) | **Vibe Coding** · Arquivos de UX | Glossário de Product Design publicado, com banco no Supabase, área admin com login e RLS, e deploy na Vercel | Individual |
 | [S13](./S13-agente-simulacao-entrevistas/) | **Agente de IA** · Simulação de entrevistas | Agente com regra de "confirmo", fontes de verdade, proteção contra injeção e 3 testes documentados | Individual |
+| [S14](./S14-escala-e-otimizacao/) | **Escala e Otimização** · ElasMapeiam | Deploy, teste de pico com 20 relatos, tentativa automática, custo de ≈ R$ 0,0055 por relato e roadmap | Individual |
+| [S15](./S15-apresentacao-feedback-de-mercado/) | **Apresentação + Feedback de Mercado** · ElasMapeiam | Questionário com 172 respostas, benchmark, pré-projeto e teste com 5 usuárias que virou 3 PRs | Individual |
+| [S16](./S16-projeto-final/) | **Projeto Final** · ElasMapeiam | Mapa colaborativo de bicicletários no ar, validação humana com 3 avaliadoras em 20 casos reais e pitch de 5 minutos | Individual |
 
 ## Competências trabalhadas
 
@@ -43,6 +47,8 @@ Status ...... Em andamento
 - **Negócio:** tamanho do problema em reais, precificação, hipótese de A para B, teste com critério de seguir, ajustar ou parar
 - **Consultoria:** priorização de caso de uso, benchmarking, business case, plano de 90 dias e pitch executivo
 - **Vibe coding:** plano faseado, desenvolvimento com IA, banco de dados, autenticação, Row Level Security e deploy
+- **Produto em produção:** variáveis de ambiente, teste de pico, tentativa automática, custo fixo e variável, limites de plano e roadmap
+- **Pesquisa e validação:** questionário com critério de corte definido antes, social listening, teste com usuárias e validação humana da IA em duas rodadas
 
 ## Ferramentas
 
@@ -50,6 +56,6 @@ Claude · Claude Code · ChatGPT · Gemini · Make · Google Sheets · Excel · 
 
 ---
 
-Os dados de pessoas usados nos projetos são fictícios.
+Os dados de pessoas usados nos projetos são fictícios, exceto no ElasMapeiam (S14 a S16), que usa respostas de questionário e mensagens reais do grupo, anonimizadas.
 
 [Portfólio](https://www.alexsandramoura.com.br) · [LinkedIn](https://www.linkedin.com/in/alexsandramoura)
